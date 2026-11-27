@@ -1,0 +1,9 @@
+# Arquivos temporários e compilados
+*~
+*.class
+*.log
+*.zip
+build/
+/dist/
+nbproject/private/
+exception-log-track.xml
