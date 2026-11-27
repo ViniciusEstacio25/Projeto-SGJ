@@ -1,0 +1,4 @@
+<config>
+	<settings verbose="true"/>
+	<database url="jdbc:mysql://localhost:3307/sgj_jogos" user="root" password="root"/>
+</config>
